@@ -1,0 +1,17 @@
+#titulo {
+  text-align: center;
+  color: #1F4E79;
+}
+p {
+  font-family: Arial;
+  font-size: 16px;
+}
+.btn {
+  background: #00B29A;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+}
+.btn:hover {
+  background: #007A6A;
+}
